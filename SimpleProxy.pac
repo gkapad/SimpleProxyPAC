@@ -23,7 +23,7 @@ var FindProxyForURL = function(init, profiles) {
         "use strict";
 
         //
-        // Server local ips/host normal
+        // Serve local ips/host normal
         //
                 if (/^"127\.0\.0\.0\/8"$/.test(host) || /^[^:]+:\/\/::*\//.test(url) || /^localhost$/.test(host) || /\.host$/.test(host) || /\.local$/.test(host) || /\.local1$/.test(host) || /\.local2$/.test(host) || /\.local3$/.test(host) || /\.local10$/.test(host) || /\.router$/.test(host)) return "DIRECT";
 
