@@ -9,6 +9,7 @@
   (access method) for fetching a given URL.
 - **Read more...**
     - https://en.wikipedia.org/wiki/Proxy_auto-config
+    - https://en.wikipedia.org/wiki/Web_Proxy_Auto-Discovery_Protocol
     - https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Proxy_servers_and_tunneling/Proxy_Auto-Configuration_PAC_file
 
 
