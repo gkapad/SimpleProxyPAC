@@ -49,7 +49,7 @@
 
 	-	```"SOCKS5 127.0.0.1:1234"``` - for a `socks5` proxy
 	- 	```"SOCKS5 127.0.0.1:1234; SOCKS 127.0.0.1:5678;"``` - for a `sockv5` and a `sockv4` proxies
-	- 	```"HTTP 127.0.0.1:8080; HTTP 127.0.0.1:8043;"``` - for `http` and `https` proxies
+	- 	```"HTTP 127.0.0.1:8080; HTTPS 127.0.0.1:8043;"``` - for `http` and `https` proxies
 	- 	```"DIRECT;"``` - for the system's proxy ( or what the user have set for current app )
 
 
@@ -102,7 +102,7 @@
 
 ## - What i should be care of ?
 - Well..., the common things:
-    - Don't use an online `PAC` ( or any online anything ), from a source that
+    - Don't use an online `PAC` ( or any online something ), from a source that
     don't trust. If that `PAC` is ok at the time you choose it, an `evil` site
     can alter this config at any time, without you to notice it.
 
