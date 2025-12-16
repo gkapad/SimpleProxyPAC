@@ -44,12 +44,12 @@
 
 - 	The `main function` test/check the `uri` ( i think browsers pass only the
 	domain part for privacy reasons ), and then the `main function` replies
-	( directly or through another function), a `string` lists the proxies
+	( directly or through another function ), a `string` lists the proxies
 	available for the requested `domain`, separated by `;`, if more than one
 	proxy is available. Here some `strings`:
 
 	-	```"SOCKS5 127.0.0.1:1234"``` - for a `socks5` proxy
-	- 	```"SOCKS5 127.0.0.1:1234; SOCKS 127.0.0.1:5678;"``` - for a `sockv5` and a `sockv4` proxies
+	- 	```"SOCKS5 127.0.0.1:1234; SOCKS 127.0.0.1:5678;"``` - for a `socks5` and a `socks4` proxies
 	- 	```"HTTP 127.0.0.1:8080; HTTPS 127.0.0.1:8043;"``` - for `http` and `https` proxies
 	- 	```"DIRECT;"``` - for the system's proxy ( or what the user have set for current app )
 
@@ -103,21 +103,21 @@
 
 ## - What i should be care of ?
 - Well..., the common things:
-    - Don't use an online `PAC` ( or any online something ), from a source that
-    don't trust. If that `PAC` is ok at the time you choose it, an `evil` site
-    can alter this config at any time, without you to notice it.
+    - Don't use an online `PAC` url ( or any online something ), from a source
+    that don't trust. If that `PAC` is ok at the time you choose it, an `evil`
+    site can alter this config at any time, without you to notice it.
 
-    - So better, use the `static` file approach:
+    - So, better use the `static` file approach:
     - - carefully choose your config
     - - and save it locally.
 
     - Don't use `proxies` you don't trust.
-    No matter if conspiracies theories exists or not, a `proxy` is a computer,
-    that watch, maybe log even worst alter your traffic.
+    No matter if conspiracy theories exists or not, a `proxy` is a computer,
+    that watch, maybe log, even worst alter your traffic.
 
     - Especially `protocols` like `tor` or `i2p`, **have** to be
-    **proxied by yourself**, in order to server their purpose and try
-    their best for your anonymity and your privacy.
+    **proxied by yourself**, in order to serve their purpose
+    and try their best for your anonymity and your privacy.
 
     - Read to know, from what a `proxy` **can** or **cannot** protects you.
     For example:
