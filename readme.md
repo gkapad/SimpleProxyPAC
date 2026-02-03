@@ -1,6 +1,6 @@
 
 # SimpleProxyPAC
-- kapad`25, created: 25.291, last update: 25.291
+- kapad`25, created: 25.291, last update: 26.034
 
 
 ## - What is it ?
@@ -32,27 +32,23 @@
 		- if the `i2p` proxy is down, nothing works
 		- if want to pass some `clean` traffic outside, that is impossible
 
-- 	So, that's why.
-
-
 
 ## - How...
 
-- 	In general and in short, `PAC` scripts, ( yes they are scripts even if
-	we `sense` them like config ), consists of a `main function`,
+- 	In general and in short, a `PAC` script, ( yes they are scripts even if
+	we `sense` them like config ), consists of a single `main function`,
 	your browser call each time wants to connect to a `uri`.
 
-- 	The `main function` test/check the `uri` ( i think browsers pass only the
-	domain part for privacy reasons ), and then the `main function` replies
-	( directly or through another function ), a `string` lists the proxies
-	available for the requested `domain`, separated by `;`, if more than one
-	proxy is available. Here some `strings`:
+- 	The `main function` tests/checks the `uri` ( i think browsers pass only the
+	domain part for privacy reasons ), and then replies ( directly or through
+	another function ), a `string` lists the proxies available for the
+	requested `domain`, separated by `;` if more than one proxy is available.
+	Here some example `strings`:
 
 	-	```"SOCKS5 127.0.0.1:1234"``` - for a `socks5` proxy
-	- 	```"SOCKS5 127.0.0.1:1234; SOCKS 127.0.0.1:5678;"``` - for a `socks5` and a `socks4` proxies
-	- 	```"HTTP 127.0.0.1:8080; HTTPS 127.0.0.1:8043;"``` - for `http` and `https` proxies
-	- 	```"DIRECT;"``` - for the system's proxy ( or what the user have set for current app )
-
+	- 	```"SOCKS5 127.0.0.1:1234; SOCKS 127.0.0.1:5678;"``` - for a `socks5` and a `socks4` proxy
+	- 	```"HTTP 127.0.0.1:8080; HTTPS 127.0.0.1:8043;"``` - for `http` and `https` proxy
+	- 	```"DIRECT;"``` - for the system's proxy
 
 
 ## - Any Example ?
@@ -70,7 +66,6 @@
 - 	Look inside `SimpleProxy.pac` or `SimpleProxyTor.pac`
     - at line `#57` can set the `tor` proxy
     - at line `#62` can set the `i2p` proxy
-
 
 
 ## - How to Install and Use
@@ -100,7 +95,6 @@
 			[./browser-settings-static.jpg](./browser-settings-static.jpg)
 
 
-
 ## - What i should be care of ?
 - Well..., the common things:
     - Don't use an online `PAC` url ( or any online something ), from a source
@@ -119,7 +113,7 @@
     **proxied by yourself**, in order to serve their purpose
     and try their best for your anonymity and your privacy.
 
-    - Read to know, from what a `proxy` **can** or **cannot** protects you.
+    - Read to know, from what such a `proxy` **can** or **cannot** protects you.
     For example:
     - `tor` - https://support.torproject.org/about/protections/
     - `i2p` - https://geti2p.net/en/docs/how/intro ,
